@@ -1,0 +1,25 @@
+p {
+    color: #292f06;
+background-color: aliceblue;
+}
+
+/* yorum satırı herhangi bir etkisi yoktur. */
+body {
+    background-color: #d1ecdf;
+}
+
+h1 {
+    color: #f5f5f5;
+    background-color: #03330c;
+    text-align: center;
+}
+
+img {
+    width: 20%;
+    height: auto;
+    border:solid 5px #070b08;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10%;
+}
