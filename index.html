@@ -1,19 +1,170 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anasayfa</title>
-<link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" type="image/x-icon" href="images/ikon.png">
 </head>
+
 <body>
-    <h1>Hoşgeldinizzzzz.......</h1>
-    <ul>
-        <li><a class="active" href="index.html">Ana Sayfa</a></li>
-        <li><a href="ürünler.html">Ürünler</a></li>
-        <li><a href="hakkimizda.html">Hakkımızda</a></li>
-        <li><a href="iletisim.html">İletişim</a></li>
-        <li><a href="login.html">Giriş yap</a></li>
-    </ul>
+    <header>
+        <h1>OBJÉ</h1>
+        <div class="logo">OBJÉ</div>
+
+        <nav>
+            <ul>
+                <li><a class="active" href="index.html">Ana Sayfa</a></li>
+                <li><a href="koleksiyon.html">Koleksiyon</a></li>
+                <li><a href="uretim.html">Üretim</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+                <li><a href="urun.html">Ürünler</a></li>
+            </ul>
+        </nav>
+        <form class="arama-alani" action="https://www.google.com/search" method="get">
+            <input type="search" name="q" placeholder="Google'da ara..." required>
+            <button type="submit">⌕</button>
+        </form>
+
+    </header>
+
+
+
+    <section class="ana-giris">
+
+        <div class="ana-giris-text">
+            <p class="eyebrow">SERAMİK • TASARIM • OBJE</p>
+
+            <h1>
+                Nesnelere<br>
+                yeni bir bakış.
+            </h1>
+
+            <p class="ana-giris-aciklama">
+                OBJÉ, gündelik nesneleri özgün formlar
+                ve çağdaş tasarım anlayışıyla yeniden
+                yorumlayan bağımsız bir seramik markasıdır.
+            </p>
+
+        </div>
+
+        <div class="ana-giris-gorsel">
+            <img src="images/buyuk seramik.jpeg" alt="OBJÉ seramik tasarımları">
+        </div>
+    </section>
+
+
+
+    <section class="marka-bolumu">
+
+        <div class="marka-gorsel sol-gorsel">
+            <img src="images/sol seramik.jpg" alt="Seramik vazo">
+        </div>
+
+        <div class="marka-yazi">
+            <h2>Formun<br>farklı hâlleri.</h2>
+
+            <p>
+                OBJÉ koleksiyonları, seramiğin
+                zamansız doğasını çağdaş formlarla
+                buluşturur.
+            </p>
+        </div>
+
+        <div class="marka-gorsel sag-gorsel">
+            <img src="images/sag seramik.jpg" alt="Siyah seramik vazo">
+        </div>
+
+    </section>
+
+
+
+<!-- 04 — ATÖLYEDEN KARELER -->
+<section class="atolyeden-bolumu">
+
+    <div class="atolye-baslik">
+        <span>04 — OBJÉ STÜDYO</span>
+        <h2>Atölyeden Kareler</h2>
+    </div>
+
+    <div class="atolye-ana-gorsel">
+        <img src="images/atolye 1.jpg" alt="OBJÉ atölyesi">
+    </div>
+
+    <div class="atolye-aciklama">
+        <h3>Tasarımın hayat bulduğu alan</h3>
+        <p>
+            OBJÉ'nin üretim alanı, fikirlerin özgürce gelişebildiği ve
+            farklı tasarım yaklaşımlarının bir araya geldiği bir çalışma
+            ortamı olarak düşünülür. Burada estetik kaygılar kadar
+            malzemenin özellikleri, kullanım alışkanlıkları ve nesnelerin
+            gündelik yaşamla kurduğu ilişki de önem taşır.
+        </p>
+    </div>
+
+    <div class="atolye-detaylar">
+
+        <div class="atolye-kart">
+            <img src="images/atolye 2.jpg  " alt="Atölye çalışma alanı">
+            <h3>Çalışma alanı</h3>
+            <p>
+                Düzen, araçlar ve malzemeler; tasarım sürecinin doğal
+                parçalarıdır. Atölyedeki her detay, üretime eşlik eden
+                yaratıcı düşüncenin bir yansımasıdır.
+            </p>
+        </div>
+
+        <div class="atolye-kart">
+            <img src="images/atolye 3.jpg" alt="Seramik ürün detayları">
+            <h3>Detaylara yakından</h3>
+            <p>
+                Farklı formlar, yüzeyler ve dokular bir arada
+                değerlendirilerek nesnelerin görsel bütünlüğü oluşturulur.
+                Her detay, tasarımın genel karakterini tamamlayan bir
+                unsur olarak ele alınır.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 05 — KAPANIŞ -->
+<section class="ana-kapanis">
+
+    <span>OBJÉ · SERAMİK VE TASARIM</span>
+
+    <h2>Nesnelere yeni bir bakış.</h2>
+
+    <div class="kapanis-alt">
+        <p>
+            OBJÉ, gündelik yaşamın içinde yer alan nesnelere farklı bir
+            perspektiften yaklaşır. Form, işlev ve estetik arasındaki
+            ilişkiyi yeniden yorumlayarak sıradan görünen detayların
+            taşıdığı tasarım potansiyeline odaklanır.
+        </p>
+
+        <p>
+            Zamana bağlı kalmayan tasarım anlayışıyla ortaya çıkan
+            ürünler, yaşam alanlarında yalnızca kullanılan değil,
+            aynı zamanda mekânın karakterine katkıda bulunan nesneler
+            olarak konumlanır.
+        </p>
+
+        <a href="koleksiyon.html">KOLEKSİYONLARI KEŞFET →</a>
+    </div>
+
+</section>
+
+
+
+
+
+
 </body>
+
 </html>
